@@ -254,6 +254,9 @@ em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em;color:var(--
   .header-linkedin{width:28px;height:28px}
   .lang-btn{padding:3px 6px;font-size:8px}
   .header-inner{padding:0 6px}
+  /* Job layout: smaller first column for long company names */
+  .job-main{grid-template-columns:160px 1fr}
+  .job-company{font-size:11px}
 }
 
 /* 800px: Layout changes (hero, metrics, jobs, education, contact) */
@@ -307,6 +310,10 @@ em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em;color:var(--
   .job-logo{width:36px;height:36px}
   .contact{padding-inline:0}
   .contact-footer{font-size:9px}
+  /* Fix job layout for very small screens */
+  .job-main{grid-template-columns:1fr;gap:6px}
+  .job-main>*:last-child{grid-column:1}
+  .job-company{font-size:12px}
 }
 
 /* Focus visible polyfill */
