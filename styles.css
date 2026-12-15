@@ -164,8 +164,12 @@ em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.075em;color:var(--
 /* Experience */
 .experience{background:#0d1319}
 .experience-list{margin-top:55px;border-top:1px solid var(--line)}
-.job{position:relative;display:grid;grid-template-columns:180px 1fr 35px;gap:30px;padding:33px 4px;border-bottom:1px solid var(--line);transition:background .3s,padding .3s}
+.job{position:relative;display:grid;grid-template-columns:180px 1fr 35px;gap:30px;padding:33px 4px;border-bottom:1px solid var(--line);transition:background .3s,padding .3s,border-color .3s}
 .job:hover{background:rgba(185,252,109,.055);padding-inline:16px}
+.job--active{background:rgba(185,252,109,.08);border-left:3px solid var(--lime);padding-inline-start:13px}
+.job--active .job-company{color:var(--lime)}
+.job--active .job h2{color:var(--ink)}
+.job--active .job-main>p:last-child{color:#bcc8d1}
 .job-meta{font:10px/1.8 var(--mono);color:var(--muted);display:flex;flex-direction:column}
 .job-main{display:grid;grid-template-columns:190px 1fr;gap:28px}
 .job-company-wrapper{display:flex;align-items:center;gap:12px;flex-wrap:nowrap;min-width:0}

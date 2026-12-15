@@ -184,6 +184,7 @@ const mobileDrawerBackdrop = document.querySelector('.mobile-drawer__backdrop');
 const langButtons = document.querySelectorAll('.lang-btn');
 const mobileLangButtons = document.querySelectorAll('.mobile-drawer__lang .lang-btn');
 const navIndicator = document.querySelector('.nav-indicator');
+const jobArticles = document.querySelectorAll('.experience-list .job');
 
 // ============================================================================
 // i18n System
@@ -401,6 +402,33 @@ function updateActiveNav() {
       navIndicator.style.opacity = '1';
     }
   }
+
+  // Highlight active job in experience section
+  updateActiveJob();
+}
+
+function updateActiveJob() {
+  const scrollY = window.scrollY + 150; // offset for header
+  let activeJob = null;
+
+  // Re-query in case DOM changed
+  const jobs = document.querySelectorAll('.experience-list .job');
+  // Debug: console.log('updateActiveJob, jobs found:', jobs.length, 'scrollY:', scrollY);
+  
+  jobs.forEach(job => {
+    const top = job.offsetTop;
+    const height = job.offsetHeight;
+    // Debug: console.log('Job:', job.querySelector('.job-company')?.textContent, 'top:', top, 'height:', height, 'in range:', scrollY >= top && scrollY < top + height);
+    if (scrollY >= top && scrollY < top + height) {
+      activeJob = job;
+    }
+  });
+
+  jobs.forEach(job => {
+    const isActive = job === activeJob;
+    job.classList.toggle('job--active', isActive);
+    job.setAttribute('aria-current', isActive ? 'true' : 'false');
+  });
 }
 
 // ============================================================================
