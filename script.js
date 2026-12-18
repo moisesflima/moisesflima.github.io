@@ -64,7 +64,8 @@ const translations = {
         { title: "Backend", items: "Java 8 - 21, Spring Boot, Spring Cloud, WebFlux, APIs REST, Node.js" },
         { title: "Dados & eventos", items: "Kafka, RabbitMQ, Redis, PostgreSQL, Oracle, DynamoDB, Cloud Spanner" },
         { title: "Cloud & plataforma", items: "AWS, Azure, GCP, Docker, Kubernetes, GKE, CI/CD, Jenkins" },
-        { title: "Frontend", items: "Angular, TypeScript, JavaScript e experiências integradas a produtos complexos" }
+        { title: "Frontend", items: "Angular, TypeScript, JavaScript e experiências integradas a produtos complexos" },
+        { title: "Observabilidade", items: "Datadog, SonarQube, Prometheus, Grafana, OpenTelemetry, ELK Stack" }
       ]
     },
     education: {
@@ -148,7 +149,8 @@ const translations = {
         { title: "Backend", items: "Java 8 - 21, Spring Boot, Spring Cloud, WebFlux, REST APIs, Node.js" },
         { title: "Data & events", items: "Kafka, RabbitMQ, Redis, PostgreSQL, Oracle, DynamoDB, Cloud Spanner" },
         { title: "Cloud & platform", items: "AWS, Azure, GCP, Docker, Kubernetes, GKE, CI/CD, Jenkins" },
-        { title: "Frontend", items: "Angular, TypeScript, JavaScript and experiences integrated into complex products" }
+        { title: "Frontend", items: "Angular, TypeScript, JavaScript and experiences integrated into complex products" },
+        { title: "Observability", items: "Datadog, SonarQube, Prometheus, Grafana, OpenTelemetry, ELK Stack" }
       ]
     },
     education: {
