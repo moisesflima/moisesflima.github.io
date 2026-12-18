@@ -19,6 +19,10 @@ html{scroll-behavior:smooth;overflow-x:hidden}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--font);overflow-x:hidden}
 .grain{position:fixed;inset:0;pointer-events:none;z-index:5;opacity:.055;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.9'/%3E%3C/svg%3E")}
 
+/* Skip Link (Accessibility) */
+.skip-link{position:absolute;top:-100%;left:50%;transform:translateX(-50%);z-index:200;padding:12px 24px;background:var(--lime);color:#10140c;font:600 13px var(--font);text-decoration:none;border-radius:0 0 8px 8px;box-shadow:0 4px 24px rgba(0,0,0,.4);transition:top var(--transition-fast)}
+.skip-link:focus{top:0;outline:none}
+
 /* Container */
 .container{width:100%;max-width:var(--container-max);margin:0 auto;padding:0 clamp(24px,5vw,48px)}
 

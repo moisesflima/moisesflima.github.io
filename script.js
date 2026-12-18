@@ -81,6 +81,9 @@ const translations = {
     },
     cv: {
       download: "Baixar CV"
+    },
+    a11y: {
+      skipToContent: "Pular para o conteúdo principal"
     }
   },
   en: {
@@ -162,6 +165,9 @@ const translations = {
     },
     cv: {
       download: "Download CV"
+    },
+    a11y: {
+      skipToContent: "Skip to main content"
     }
   }
 };
